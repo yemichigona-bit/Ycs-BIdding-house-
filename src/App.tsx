@@ -7,6 +7,7 @@ import { HostListings } from '@/pages/host/Listings';
 import { HostCreateListing } from '@/pages/host/CreateListing';
 import { HostEditListing } from '@/pages/host/EditListing';
 import { HostOrders } from '@/pages/host/Orders';
+import { HostWaitlist } from '@/pages/host/Waitlist';
 import { BuyerDashboard } from '@/pages/buyer/Dashboard';
 import { BuyerOrders } from '@/pages/buyer/Orders';
 import { BuyerBids } from '@/pages/buyer/Bids';
@@ -91,6 +92,12 @@ function AppRoutes() {
       <Route path="/host/orders" element={
         <ProtectedRoute allowedRole="host">
           <HostOrders />
+        </ProtectedRoute>
+      } />
+      
+      <Route path="/host/waitlist" element={
+        <ProtectedRoute allowedRole="host">
+          <HostWaitlist />
         </ProtectedRoute>
       } />
       

@@ -15,7 +15,8 @@ import {
   Star,
   LogOut,
   SwitchCamera,
-  ShoppingBag as LogoIcon
+  ShoppingBag as LogoIcon,
+  Mail,
 } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
 
@@ -127,6 +128,10 @@ export function HostListings() {
             <ShoppingBag className="w-5 h-5" />
             <span>Orders</span>
           </Link>
+          <Link to="/host/waitlist" className="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-lg">
+            <Mail className="w-5 h-5" />
+            <span>Waitlist</span>
+          </Link>
         </nav>
 
         <div className="absolute bottom-0 left-0 right-0 p-4 border-t">
@@ -172,6 +177,9 @@ export function HostListings() {
             </Link>
             <Link to="/host/orders" className="p-2 hover:bg-gray-100 rounded-lg">
               <ShoppingBag className="w-5 h-5" />
+            </Link>
+            <Link to="/host/waitlist" className="p-2 hover:bg-gray-100 rounded-lg">
+              <Mail className="w-5 h-5" />
             </Link>
           </div>
         </div>

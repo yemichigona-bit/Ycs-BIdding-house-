@@ -13,7 +13,8 @@ import {
   AlertCircle,
   LogOut,
   SwitchCamera,
-  Star
+  Star,
+  Mail,
 } from 'lucide-react';
 
 function StatCard({ 
@@ -87,6 +88,10 @@ export function HostDashboard() {
             <ShoppingBag className="w-5 h-5" />
             <span>Orders</span>
           </Link>
+          <Link to="/host/waitlist" className="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-lg">
+            <Mail className="w-5 h-5" />
+            <span>Waitlist</span>
+          </Link>
         </nav>
 
         <div className="absolute bottom-0 left-0 right-0 p-4 border-t">
@@ -132,6 +137,9 @@ export function HostDashboard() {
             </Link>
             <Link to="/host/orders" className="p-2 hover:bg-gray-100 rounded-lg">
               <ShoppingBag className="w-5 h-5" />
+            </Link>
+            <Link to="/host/waitlist" className="p-2 hover:bg-gray-100 rounded-lg">
+              <Mail className="w-5 h-5" />
             </Link>
           </div>
         </div>
